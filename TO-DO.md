@@ -12,6 +12,7 @@
 * Show subelements when modding (timing issue?)
 * Vertex decorator as circle
 * Winding order
+* Skin - New buttons etc
 
 # Long-range
 * Selectable and user-modifiable elements
