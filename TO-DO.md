@@ -1,5 +1,4 @@
 # Main path
-* (done) Alternative sector appearance for angle decorator when 90 degrees
 * Don't be so hasty to re-create subelements (including those of curves & 2D elements)
 * Choose whether to show edges & angle decorators
 * How to decorate angles & edges
@@ -17,3 +16,8 @@
 # Long-range
 * Selectable and user-modifiable elements
 * Scripting of proof stages
+---
+
+# History
+
+* (done) Alternative sector appearance for angle decorator when 90 degrees
