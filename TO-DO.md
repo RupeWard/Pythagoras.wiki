@@ -13,3 +13,6 @@
 * Vertex decorator as circle
 * Winding order
 
+# Long-range
+* Selectable and user-modifiable elements
+* Scripting of proof stages
