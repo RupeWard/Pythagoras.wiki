@@ -1,0 +1,15 @@
+# Main path
+* Alternative sector appearance for angle decorator when 90 degrees
+* Don't be so hasty to re-create subelements (including those of curves & 2D elements)
+* Choose whether to show edges & angle decorators
+* How to decorate angles & edges
+* Use triangle edge instead of creating side (proof stage)
+* Add congruent triangles (proof stage)
+* Annotations (possible proof stage refactor - should they be objects?)
+
+# Back-burner
+* Circle UVs
+* Show subelements when modding (timing issue?)
+* Vertex decorator as circle
+* Winding order
+
