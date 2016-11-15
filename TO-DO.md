@@ -1,6 +1,4 @@
 # Main path
-* Don't be so hasty to re-create subelements (including those of curves & 2D elements)
-* Max size for angle elements (is min side length)
 * Choose whether to show edges & angle decorators
 * How to decorate angles & edges
 * Use triangle edge instead of creating side (proof stage)
@@ -21,4 +19,6 @@
 
 # History
 
+* (done) Don't be so hasty to re-create subelements (including those of curves & 2D elements)
+* (done) Max size for angle elements (is min side length)
 * (done) Alternative sector appearance for angle decorator when 90 degrees
