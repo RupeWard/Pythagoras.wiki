@@ -1,8 +1,11 @@
 # Main path
+* Proof stage 0/1 cases
+* Add messaging to proof stages (with pause/resume)
+* Centering objects 
+* Removing objects when reversing creation stages
+* Text panel fade
 * Choose whether to show edges & angle decorators
 * How to decorate angles & edges
-* Use triangle edge instead of creating side (proof stage)
-* Add congruent triangles (proof stage)
 * Annotations (possible proof stage refactor - should they be objects?)
 
 # Back-burner
@@ -19,6 +22,8 @@
 
 # History
 
+* (done) Use triangle edge instead of creating side (proof stage)
+* (done Add congruent triangles (proof stage)
 * (done) Don't be so hasty to re-create subelements (including those of curves & 2D elements)
 * (done) Max size for angle elements (is min side length)
 * (done) Alternative sector appearance for angle decorator when 90 degrees
