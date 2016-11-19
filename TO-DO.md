@@ -7,6 +7,7 @@
 * Annotations (possible proof stage refactor - should they be objects?)
 
 # Back-burner
+* Provider requirements/validation
 * Circle UVs
 * Show subelements when modding (timing issue?)
 * Vertex decorator as circle
