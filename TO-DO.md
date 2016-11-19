@@ -1,5 +1,5 @@
 # Main path
-* Show normal line
+* improve line stuff - deal with zeros, parallels, etc
 * Show shear lines
 * Add messaging to proof stages (with pause/resume)
 * Text panel fade
@@ -23,6 +23,7 @@
 
 # History
 
+* (done) Show normal line
 * (done) Proof stage 0/1 cases
 * (done) Destroying objects when reversing creation stages
 * (done) Use triangle edge instead of creating side (proof stage)
