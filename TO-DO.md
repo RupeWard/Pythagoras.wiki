@@ -1,12 +1,14 @@
 # Main path
+* Show normal line
+* Show shear lines
 * Add messaging to proof stages (with pause/resume)
-* Centering objects 
 * Text panel fade
 * Choose whether to show edges & angle decorators
 * How to decorate angles & edges
 * Annotations (possible proof stage refactor - should they be objects?)
 
 # Back-burner
+* Centering objects (or some other way to pulse them - maybe with shader?)
 * Provider requirements/validation
 * Circle UVs
 * Show subelements when modding (timing issue?)
