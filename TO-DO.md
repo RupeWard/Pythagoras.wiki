@@ -1,6 +1,7 @@
 # Main path
+* extend line decorator to do dashes
+* extend curve decorator to do dashes (line segment uvs)
 * improve line stuff - deal with zeros, parallels, etc
-* Show shear lines
 * Add messaging to proof stages (with pause/resume)
 * Text panel fade
 * Choose whether to show edges & angle decorators
@@ -23,6 +24,7 @@
 
 # History
 
+* (done) Show shear lines
 * (done) Show normal line
 * (done) Proof stage 0/1 cases
 * (done) Destroying objects when reversing creation stages
