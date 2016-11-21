@@ -16,6 +16,7 @@
 * Vertex decorator as circle
 * Winding order
 * Skin - New buttons etc
+* layering/transparency? (render queue)
 
 # Long-range
 * Selectable and user-modifiable elements
