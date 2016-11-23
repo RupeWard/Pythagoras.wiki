@@ -1,4 +1,5 @@
 # Main path
+* pulse/scale
 * extend line decorator to do dashes
 * extend curve decorator to do dashes (line segment uvs)
 * improve line stuff - deal with zeros, parallels, etc
