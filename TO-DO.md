@@ -8,6 +8,7 @@
 * Choose whether to show edges & angle decorators
 * How to decorate angles & edges
 * Annotations (possible proof stage refactor - should they be objects?)
+* Rationalise helper hierarchy
 
 # Back-burner
 * Centering objects (or some other way to pulse them - maybe with shader?)
