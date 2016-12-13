@@ -1,16 +1,20 @@
 # Main path
-* pulse/scale
+* remove spaces from object names
+* shear square - delete internal shear stage & test, then enable change direction
+* shear square - add guideline and (direction-dependent) annotations 
+* edge identifier for shear parallelogram stage
+* shear parallelogram - complex stage.  
+* complex proof stage base class (when ready, extracting generic parts from shear square & parallelogram)
 * extend line decorator to do dashes
 * extend curve decorator to do dashes (line segment uvs)
-* improve line stuff - deal with zeros, parallels, etc
 * Add messaging to proof stages (with pause/resume)
 * Text panel fade
-* Choose whether to show edges & angle decorators
 * How to decorate angles & edges
 * Annotations (possible proof stage refactor - should they be objects?)
-* Rationalise helper hierarchy
 
 # Back-burner
+* Rationalise helper hierarchy
+* improve line stuff - deal with zeros, parallels, etc
 * Centering objects (or some other way to pulse them - maybe with shader?)
 * Provider requirements/validation
 * Circle UVs
@@ -27,6 +31,8 @@
 
 # History
 
+* (done) pulse/scale
+* (done) Choose whether to show edges & angle decorators
 * (done) Show shear lines
 * (done) Show normal line
 * (done) Proof stage 0/1 cases
